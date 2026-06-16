@@ -1,0 +1,124 @@
+{
+  "sessions": {
+    "EUJ3E9": {
+      "name": "Projeto Vibe Coding",
+      "description": "Criar um app vibecoded",
+      "groupSize": 5,
+      "referenceMaterial": "https://google.com/material",
+      "id": "EUJ3E9",
+      "students": [],
+      "status": "waiting",
+      "groups": []
+    },
+    "94XYC3": {
+      "name": "tesste",
+      "description": "asasdasd",
+      "groupSize": 5,
+      "referenceMaterial": "",
+      "id": "94XYC3",
+      "students": [
+        {
+          "id": "s0bvxfb",
+          "name": "Elena Mendes",
+          "linkedin": "https://www.linkedin.com/in/daniel-carranca/",
+          "photoUrl": "https://i.pravatar.cc/150?u=s0bvxfb",
+          "bio": "Profissional apaixonado por negócios e inovação. Sempre buscando entregar os melhores resultados na FIAP.",
+          "hardSkills": [
+            "Estratégia",
+            "Marketing",
+            "Finanças"
+          ],
+          "softSkills": [
+            "Comunicação",
+            "Liderança"
+          ],
+          "availability": "Ambos"
+        }
+      ],
+      "status": "waiting",
+      "groups": []
+    },
+    "JIOI8L": {
+      "name": "Estrategia de IA",
+      "description": "testes testes de estrategia de IA",
+      "groupSize": 5,
+      "referenceMaterial": "",
+      "id": "JIOI8L",
+      "students": [
+        {
+          "id": "hdexss6",
+          "name": "Ana Silva",
+          "linkedin": "https://www.linkedin.com/in/daniel-carranca/",
+          "photoUrl": "https://i.pravatar.cc/150?u=hdexss6",
+          "bio": "Profissional apaixonado por negócios e inovação. Sempre buscando entregar os melhores resultados na FIAP.",
+          "hardSkills": [
+            "Estratégia",
+            "Finanças",
+            "Dados"
+          ],
+          "softSkills": [
+            "Resiliência",
+            "Negociação"
+          ],
+          "availability": "Online"
+        },
+        {
+          "id": "5omg8by",
+          "name": "Bruna Oliveira",
+          "linkedin": "https://linkedin.com/in/wellingtonfelixs/",
+          "photoUrl": "https://i.pravatar.cc/150?u=5omg8by",
+          "bio": "Profissional apaixonado por negócios e inovação. Sempre buscando entregar os melhores resultados na FIAP.",
+          "hardSkills": [
+            "Finanças",
+            "Gestão Ágil",
+            "Marketing"
+          ],
+          "softSkills": [
+            "Resiliência",
+            "Liderança"
+          ],
+          "availability": "Online"
+        }
+      ],
+      "status": "done",
+      "groups": [
+        [
+          {
+            "id": "5omg8by",
+            "name": "Bruna Oliveira",
+            "linkedin": "https://linkedin.com/in/wellingtonfelixs/",
+            "photoUrl": "https://i.pravatar.cc/150?u=5omg8by",
+            "bio": "Profissional apaixonado por negócios e inovação. Sempre buscando entregar os melhores resultados na FIAP.",
+            "hardSkills": [
+              "Finanças",
+              "Gestão Ágil",
+              "Marketing"
+            ],
+            "softSkills": [
+              "Resiliência",
+              "Liderança"
+            ],
+            "availability": "Online"
+          },
+          {
+            "id": "hdexss6",
+            "name": "Ana Silva",
+            "linkedin": "https://www.linkedin.com/in/daniel-carranca/",
+            "photoUrl": "https://i.pravatar.cc/150?u=hdexss6",
+            "bio": "Profissional apaixonado por negócios e inovação. Sempre buscando entregar os melhores resultados na FIAP.",
+            "hardSkills": [
+              "Estratégia",
+              "Finanças",
+              "Dados"
+            ],
+            "softSkills": [
+              "Resiliência",
+              "Negociação"
+            ],
+            "availability": "Online"
+          }
+        ]
+      ]
+    }
+  }
+}
